@@ -1,0 +1,695 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Manager — CloudPanel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3e12659a3884fb47===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#2563EB',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#C2410C',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDD5',
+        'on-warning-container': '#7C2D12',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#495C95',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACBFFF',
+        'light-on-secondary-container': '#394C84',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex bg-light-surface dark:bg-dark-surface">
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" onclick="toggleMobileSidebar()" class="fixed inset-0 z-30 bg-black/40 hidden lg:hidden"></div>
+
+    <!-- Left Sidebar Navigation (Identical Shell) -->
+    <aside id="app-sidebar" class="fixed lg:sticky top-0 left-0 z-40 min-h-screen w-64 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-r border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-between transition-transform duration-surface-enter -translate-x-full lg:translate-x-0 shrink-0">
+      <div class="flex flex-col">
+        <div class="h-16 px-4 border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+          <a href="../dashboard-overview/DashboardOverview.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded">
+            <div class="w-8 h-8 rounded bg-light-primary-container text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dns</span>
+            </div>
+            <span class="sidebar-label font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">CloudPanel</span>
+          </a>
+          <button type="button" onclick="toggleDesktopSidebar()" aria-label="Collapse sidebar" class="hidden lg:inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dock_to_left</span>
+          </button>
+          <button type="button" onclick="toggleMobileSidebar()" aria-label="Close navigation" class="lg:hidden inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <nav aria-label="Main navigation" class="p-3 flex flex-col gap-gutter-lg overflow-y-auto">
+          <div class="flex flex-col gap-1">
+            <span class="sidebar-label px-3 text-label-sm uppercase text-light-outline dark:text-dark-outline">Overview</span>
+            <a href="../dashboard-overview/DashboardOverview.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+              <span class="sidebar-label">Dashboard</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <span class="sidebar-label px-3 text-label-sm uppercase text-light-outline dark:text-dark-outline">Hosting Management</span>
+            <a href="../websites-management/WebsitesManagement.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">language</span>
+              <span class="sidebar-label">Websites</span>
+            </a>
+            <a href="../file-manager/FileManager.html" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded-sm bg-light-primary-container/10 dark:bg-dark-primary-container/20 text-light-primary dark:text-dark-primary font-medium text-label-lg">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_open</span>
+              <span class="sidebar-label">File Manager</span>
+            </a>
+            <a href="#domains" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">public</span>
+              <span class="sidebar-label">Domains</span>
+            </a>
+            <a href="#databases" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">database</span>
+              <span class="sidebar-label">Databases</span>
+            </a>
+            <a href="#email" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span>
+              <span class="sidebar-label">Email Accounts</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <span class="sidebar-label px-3 text-label-sm uppercase text-light-outline dark:text-dark-outline">Tools &amp; Security</span>
+            <a href="#applications" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">apps</span>
+              <span class="sidebar-label">Applications</span>
+            </a>
+            <a href="#security" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shield</span>
+              <span class="sidebar-label">Security</span>
+            </a>
+            <a href="#backups" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">backup</span>
+              <span class="sidebar-label">Backups</span>
+            </a>
+            <a href="#analytics" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">analytics</span>
+              <span class="sidebar-label">Analytics</span>
+            </a>
+            <a href="#advanced" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">terminal</span>
+              <span class="sidebar-label">Advanced Tools</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <span class="sidebar-label px-3 text-label-sm uppercase text-light-outline dark:text-dark-outline">Account</span>
+            <a href="#settings" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+              <span class="sidebar-label">Settings</span>
+            </a>
+            <a href="#help" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">help</span>
+              <span class="sidebar-label">Help &amp; Support</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="p-3 border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="px-3 py-2 rounded bg-light-surface-container-low dark:bg-dark-surface-container flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+            <span class="sidebar-label text-mono-sm font-mono text-light-on-surface-variant dark:text-dark-on-surface-variant">sg-node-04</span>
+          </div>
+          <span class="sidebar-label text-label-sm text-success">99.98%</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Navigation Bar (Identical Shell) -->
+      <header class="sticky top-0 z-20 h-16 px-4 md:px-6 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 flex-1 max-w-xl">
+          <button type="button" onclick="toggleMobileSidebar()" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+          <div class="relative flex-1">
+            <span class="material-symbols-outlined text-[18px] text-light-outline dark:text-dark-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="global-search" type="search" placeholder="Search websites, domains, files, or tools (⌘K)..." class="w-full pl-9 pr-12 py-1.5 rounded bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent">
+            <span class="hidden sm:inline-flex items-center px-1.5 py-0.5 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-label-sm text-light-outline dark:text-dark-outline font-mono absolute right-2 top-1/2 -translate-y-1/2">⌘K</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="toggleLanguage()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low hover:bg-light-surface-container-low text-label-md text-light-on-surface dark:text-dark-on-surface transition-colors">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">translate</span>
+            <span id="lang-label">EN</span>
+          </button>
+          <button type="button" onclick="toggleTheme()" aria-label="Toggle light and dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low hover:bg-light-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant transition-colors">
+            <span id="theme-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">dark_mode</span>
+          </button>
+          <button type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low hover:bg-light-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">notifications</span>
+            <span class="w-2 h-2 rounded-full bg-warning absolute top-1.5 right-1.5"></span>
+          </button>
+          <button type="button" class="inline-flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low hover:bg-light-surface-container-low transition-colors">
+            <div class="w-7 h-7 rounded-full bg-light-primary-container text-light-on-primary flex items-center justify-center text-label-sm font-semibold">RP</div>
+            <span class="hidden md:inline text-label-lg text-light-on-surface dark:text-dark-on-surface">Raka Pratama</span>
+            <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-4 md:p-6 max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-md">
+
+        <!-- Page Breadcrumb & Title -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1">
+              <a href="../dashboard-overview/DashboardOverview.html" class="hover:text-light-primary dark:hover:text-dark-primary">Hosting Management</a>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+              <span class="text-light-on-surface dark:text-dark-on-surface font-medium">File Manager</span>
+            </nav>
+            <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">File Manager</h1>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="document.getElementById(&#39;new-item-modal&#39;).showModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low hover:bg-light-surface-container-low text-label-lg text-light-on-surface dark:text-dark-on-surface transition-colors">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">create_new_folder</span>
+              <span>New Folder</span>
+            </button>
+            <button type="button" onclick="document.getElementById(&#39;upload-zone&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-light-primary-container hover:bg-light-primary text-light-on-primary text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">upload</span>
+              <span>Upload Files</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Drag-and-Drop Upload Zone -->
+        <div id="upload-zone" class="rounded border-2 border-dashed border-accent/50 bg-light-primary-container/5 dark:bg-dark-primary-container/10 p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-light-primary-container/15 text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">cloud_upload</span>
+            </div>
+            <div>
+              <p class="text-title-md text-light-on-surface dark:text-dark-on-surface">Drag and drop files here to upload</p>
+              <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Uploading to <span class="font-mono">/home/raka/nusantaratech.id/public_html</span> (Max 512 MB)</p>
+            </div>
+          </div>
+          <button type="button" class="px-3 py-1.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-label-md hover:bg-light-surface-container-low">Browse Computer</button>
+        </div>
+
+        <!-- File Explorer Split Container -->
+        <div class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12">
+
+          <!-- Folder Tree Sidebar -->
+          <aside class="md:col-span-3 border-b md:border-b-0 md:border-r border-light-outline-variant dark:border-dark-outline-variant p-3 flex flex-col gap-1 bg-light-surface-container-low/40 dark:bg-dark-surface-container/30">
+            <p class="px-2 py-1 text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">Directory Tree</p>
+            <button type="button" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low text-left">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+              <span class="font-mono text-mono-sm">/home/raka</span>
+            </button>
+            <div class="pl-3 flex flex-col gap-1">
+              <button type="button" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-body-md text-light-on-surface dark:text-dark-on-surface font-medium hover:bg-light-surface-container-low text-left">
+                <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">folder_open</span>
+                <span class="font-mono text-mono-sm">nusantaratech.id</span>
+              </button>
+              <div class="pl-4 flex flex-col gap-1">
+                <button type="button" class="flex items-center gap-2 px-2 py-1.5 rounded-sm bg-light-primary-container/10 dark:bg-dark-primary-container/20 text-light-primary dark:text-dark-primary font-medium text-left">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder</span>
+                  <span class="font-mono text-mono-sm">public_html</span>
+                </button>
+                <button type="button" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low text-left">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder</span>
+                  <span class="font-mono text-mono-sm">wp-content</span>
+                </button>
+                <button type="button" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low text-left">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder</span>
+                  <span class="font-mono text-mono-sm">logs</span>
+                </button>
+              </div>
+              <button type="button" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low text-left">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder</span>
+                <span class="font-mono text-mono-sm">kopinusantara.id</span>
+              </button>
+              <button type="button" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low text-left">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder</span>
+                <span class="font-mono text-mono-sm">backups</span>
+              </button>
+            </div>
+          </aside>
+
+          <!-- Explorer Main Pane -->
+          <div class="md:col-span-9 flex flex-col min-w-0">
+
+            <!-- Path Breadcrumb + Explorer Action Toolbar -->
+            <div class="px-4 py-3 border-b border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-1 font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">folder_open</span>
+                  <a href="#home" class="hover:text-light-primary">home</a>
+                  <span>/</span>
+                  <a href="#site" class="hover:text-light-primary">nusantaratech.id</a>
+                  <span>/</span>
+                  <span class="text-light-on-surface dark:text-dark-on-surface font-medium">public_html</span>
+                </div>
+                <div class="relative w-full sm:w-56">
+                  <span class="material-symbols-outlined text-[16px] text-light-outline absolute left-2.5 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+                  <input type="search" oninput="filterFiles(this.value)" placeholder="Filter current folder..." class="w-full pl-8 pr-3 py-1 rounded bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-sm focus:outline-none focus:ring-2 focus:ring-accent">
+                </div>
+              </div>
+
+              <!-- Action Toolbar -->
+              <div class="flex flex-wrap items-center gap-1.5">
+                <button type="button" onclick="document.getElementById(&#39;new-item-modal&#39;).showModal()" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm text-label-md text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">note_add</span>
+                  <span>New File</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm text-label-md text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span>
+                  <span>Download</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm text-label-md text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                  <span>Copy</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm text-label-md text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">drive_file_move</span>
+                  <span>Move</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm text-label-md text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">archive</span>
+                  <span>Compress</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm text-label-md text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">unarchive</span>
+                  <span>Extract</span>
+                </button>
+                <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm text-label-md text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">key</span>
+                  <span>Permissions</span>
+                </button>
+                <button type="button" onclick="confirmDeleteFile(&#39;wp-config.php&#39;)" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm text-label-md text-light-error dark:text-dark-error hover:bg-light-error-container/40">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+                  <span>Delete</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- File & Folder List Table -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low dark:bg-dark-surface-container border-b border-light-outline-variant dark:border-dark-outline-variant">
+                  <tr>
+                    <th scope="col" class="w-10 px-4 py-2.5"><input type="checkbox" aria-label="Select all files" class="rounded border-light-outline-variant text-light-primary-container focus:ring-accent"></th>
+                    <th scope="col" class="px-3 py-2.5 text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-medium">Name</th>
+                    <th scope="col" class="px-3 py-2.5 text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-medium">Size</th>
+                    <th scope="col" class="px-3 py-2.5 text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-medium">Type</th>
+                    <th scope="col" class="px-3 py-2.5 text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-medium">Permissions</th>
+                    <th scope="col" class="px-3 py-2.5 text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-medium">Last Modified</th>
+                    <th scope="col" class="px-4 py-2.5 text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-medium text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant text-body-md">
+                  <tr class="file-row hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container/60" data-filename="wp-admin">
+                    <td class="px-4 py-2.5"><input type="checkbox" aria-label="Select wp-admin" class="rounded border-light-outline-variant text-light-primary-container focus:ring-accent"></td>
+                    <td class="px-3 py-2.5 font-medium flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">folder</span>
+                      <span>wp-admin</span>
+                    </td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">—</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Folder</td>
+                    <td class="px-3 py-2.5 font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">0755</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Nov 29, 2026 14:22</td>
+                    <td class="px-4 py-2.5 text-right">
+                      <button type="button" aria-label="More actions for wp-admin" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+                        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_vert</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr class="file-row hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container/60" data-filename="wp-content">
+                    <td class="px-4 py-2.5"><input type="checkbox" aria-label="Select wp-content" class="rounded border-light-outline-variant text-light-primary-container focus:ring-accent"></td>
+                    <td class="px-3 py-2.5 font-medium flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">folder</span>
+                      <span>wp-content</span>
+                    </td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">—</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Folder</td>
+                    <td class="px-3 py-2.5 font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">0755</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Nov 30, 2026 02:10</td>
+                    <td class="px-4 py-2.5 text-right">
+                      <button type="button" aria-label="More actions for wp-content" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+                        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_vert</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr class="file-row hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container/60" data-filename="index.php">
+                    <td class="px-4 py-2.5"><input type="checkbox" aria-label="Select index.php" class="rounded border-light-outline-variant text-light-primary-container focus:ring-accent"></td>
+                    <td class="px-3 py-2.5 font-medium flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">code</span>
+                      <span class="font-mono text-mono-md">index.php</span>
+                    </td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">405 B</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">PHP Script</td>
+                    <td class="px-3 py-2.5 font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">0644</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Nov 14, 2026 09:40</td>
+                    <td class="px-4 py-2.5 text-right">
+                      <div class="inline-flex items-center gap-1">
+                        <button type="button" aria-label="Edit index.php" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+                          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+                        </button>
+                        <button type="button" onclick="confirmDeleteFile(&#39;index.php&#39;)" aria-label="Delete index.php" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container/40">
+                          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <tr class="file-row hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container/60" data-filename="wp-config.php">
+                    <td class="px-4 py-2.5"><input type="checkbox" checked aria-label="Select wp-config.php" class="rounded border-light-outline-variant text-light-primary-container focus:ring-accent"></td>
+                    <td class="px-3 py-2.5 font-medium flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">settings_applications</span>
+                      <span class="font-mono text-mono-md">wp-config.php</span>
+                    </td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">3.4 KB</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">PHP Config</td>
+                    <td class="px-3 py-2.5 font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">0640</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Nov 29, 2026 18:05</td>
+                    <td class="px-4 py-2.5 text-right">
+                      <div class="inline-flex items-center gap-1">
+                        <button type="button" aria-label="Edit wp-config.php" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+                          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+                        </button>
+                        <button type="button" onclick="confirmDeleteFile(&#39;wp-config.php&#39;)" aria-label="Delete wp-config.php" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container/40">
+                          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <tr class="file-row hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container/60" data-filename=".htaccess">
+                    <td class="px-4 py-2.5"><input type="checkbox" aria-label="Select .htaccess" class="rounded border-light-outline-variant text-light-primary-container focus:ring-accent"></td>
+                    <td class="px-3 py-2.5 font-medium flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">description</span>
+                      <span class="font-mono text-mono-md">.htaccess</span>
+                    </td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">1.2 KB</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Apache Config</td>
+                    <td class="px-3 py-2.5 font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">0644</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Nov 20, 2026 11:15</td>
+                    <td class="px-4 py-2.5 text-right">
+                      <div class="inline-flex items-center gap-1">
+                        <button type="button" aria-label="Edit .htaccess" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+                          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+                        </button>
+                        <button type="button" onclick="confirmDeleteFile(&#39;.htaccess&#39;)" aria-label="Delete .htaccess" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container/40">
+                          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <tr class="file-row hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container/60" data-filename="assets-backup.zip">
+                    <td class="px-4 py-2.5"><input type="checkbox" aria-label="Select assets-backup.zip" class="rounded border-light-outline-variant text-light-primary-container focus:ring-accent"></td>
+                    <td class="px-3 py-2.5 font-medium flex items-center gap-2.5">
+                      <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">folder_zip</span>
+                      <span class="font-mono text-mono-md">assets-backup.zip</span>
+                    </td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">148.6 MB</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">ZIP Archive</td>
+                    <td class="px-3 py-2.5 font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">0644</td>
+                    <td class="px-3 py-2.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Nov 27, 2026 21:00</td>
+                    <td class="px-4 py-2.5 text-right">
+                      <div class="inline-flex items-center gap-1">
+                        <button type="button" aria-label="Extract assets-backup.zip" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+                          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">unarchive</span>
+                        </button>
+                        <button type="button" onclick="confirmDeleteFile(&#39;assets-backup.zip&#39;)" aria-label="Delete assets-backup.zip" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container/40">
+                          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Create File/Folder Modal -->
+  <dialog id="new-item-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-0 w-full max-w-md shadow-lg backdrop:bg-black/40">
+    <header class="px-6 py-4 border-b border-light-outline-variant dark:border-dark-outline-variant flex items-start justify-between gap-4">
+      <div>
+        <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Create New Item</h2>
+        <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Inside /public_html</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;new-item-modal&#39;).close()" aria-label="Close dialog" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form class="p-6 flex flex-col gap-4" onsubmit="event.preventDefault(); document.getElementById(&#39;new-item-modal&#39;).close();">
+      <div class="flex flex-col gap-1.5">
+        <label class="text-label-md text-light-on-surface dark:text-dark-on-surface">Item Name</label>
+        <input type="text" placeholder="e.g. robots.txt" required class="w-full px-3 py-2 rounded bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md">
+      </div>
+      <footer class="pt-4 border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-end gap-gutter-sm">
+        <button type="button" onclick="document.getElementById(&#39;new-item-modal&#39;).close()" class="px-4 py-2 rounded border border-light-outline-variant text-label-lg">Cancel</button>
+        <button type="submit" class="px-4 py-2 rounded bg-light-primary-container text-light-on-primary text-label-lg">Create</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Delete File Confirmation Modal -->
+  <dialog id="delete-file-modal" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-0 w-full max-w-md shadow-lg backdrop:bg-black/40">
+    <header class="px-6 py-4 border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <h2 class="font-headline text-title-lg text-light-error dark:text-dark-error">Delete File?</h2>
+    </header>
+    <div class="p-6">
+      <p class="text-body-md text-light-on-surface dark:text-dark-on-surface">Are you sure you want to permanently delete <strong id="delete-file-target" class="font-mono"></strong>? This action cannot be undone.</p>
+    </div>
+    <footer class="px-6 py-4 border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;delete-file-modal&#39;).close()" class="px-4 py-2 rounded border border-light-outline-variant text-label-lg">Cancel</button>
+      <button type="button" onclick="document.getElementById(&#39;delete-file-modal&#39;).close()" class="px-4 py-2 rounded bg-light-error text-light-on-error text-label-lg">Delete File</button>
+    </footer>
+  </dialog>
+
+  <!-- Edit File Content Modal -->
+  <dialog id="edit-file-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant p-0 w-full max-w-2xl shadow-lg backdrop:bg-black/40">
+    <header class="px-6 py-4 border-b border-light-outline-variant flex items-center justify-between">
+      <div><h2 class="font-headline text-title-lg">Edit File</h2><p id="edit-file-name" class="font-mono text-mono-sm text-light-on-surface-variant">wp-config.php</p></div>
+      <button type="button" onclick="document.getElementById(&#39;edit-file-modal&#39;).close()"><span class="material-symbols-outlined">close</span></button>
+    </header>
+    <form class="p-6 flex flex-col gap-4" onsubmit="event.preventDefault(); document.getElementById(&#39;edit-file-modal&#39;).close(); showToast(&#39;File saved.&#39;);">
+      <textarea rows="10" class="w-full p-3 rounded bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant font-mono text-mono-sm">&lt;?php
+define( &#39;DB_NAME&#39;, &#39;raka_wp_nusantara&#39; );
+define( &#39;DB_USER&#39;, &#39;raka_wp_admin&#39; );
+define( &#39;DB_HOST&#39;, &#39;localhost&#39; );
+define( &#39;WP_DEBUG&#39;, false );</textarea>
+      <footer class="pt-4 border-t border-light-outline-variant flex justify-end gap-2">
+        <button type="button" onclick="document.getElementById(&#39;edit-file-modal&#39;).close()" class="px-4 py-2 rounded border border-light-outline-variant text-label-lg">Cancel</button>
+        <button type="submit" class="px-4 py-2 rounded bg-light-primary-container text-light-on-primary text-label-lg">Save File</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Change Permissions (CHMOD) Modal -->
+  <dialog id="chmod-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant p-0 w-full max-w-sm shadow-lg backdrop:bg-black/40">
+    <header class="px-6 py-4 border-b border-light-outline-variant flex items-center justify-between">
+      <h2 class="font-headline text-title-lg">Change Permissions</h2>
+      <button type="button" onclick="document.getElementById(&#39;chmod-modal&#39;).close()"><span class="material-symbols-outlined">close</span></button>
+    </header>
+    <form class="p-6 flex flex-col gap-4" onsubmit="event.preventDefault(); document.getElementById(&#39;chmod-modal&#39;).close(); showToast(&#39;Permissions updated.&#39;);">
+      <div class="flex flex-col gap-1.5"><label class="text-label-md">Numeric Mode (CHMOD)</label><input type="text" value="0644" class="px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-md"></div>
+      <footer class="pt-4 border-t border-light-outline-variant flex justify-end gap-2">
+        <button type="button" onclick="document.getElementById(&#39;chmod-modal&#39;).close()" class="px-4 py-2 rounded border border-light-outline-variant text-label-lg">Cancel</button>
+        <button type="submit" class="px-4 py-2 rounded bg-light-primary-container text-light-on-primary text-label-lg">Apply</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <div id="crud-toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded bg-light-inverse-surface text-light-inverse-on-surface text-body-md shadow-lg"></div>
+
+  <script>
+    function showToast(msg) { const t = document.getElementById('crud-toast'); t.textContent = msg; t.classList.remove('hidden'); setTimeout(() => t.classList.add('hidden'), 2600); }
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+    }
+    function toggleLanguage() {
+      const lbl = document.getElementById('lang-label');
+      lbl.textContent = lbl.textContent === 'EN' ? 'ID' : 'EN';
+    }
+    function toggleDesktopSidebar() {
+      const sb = document.getElementById('app-sidebar');
+      const collapsed = sb.classList.toggle('w-16');
+      sb.classList.toggle('w-64', !collapsed);
+      sb.querySelectorAll('.sidebar-label').forEach(el => el.classList.toggle('hidden', collapsed));
+    }
+    function toggleMobileSidebar() {
+      const sb = document.getElementById('app-sidebar');
+      const bd = document.getElementById('sidebar-backdrop');
+      const isClosed = sb.classList.contains('-translate-x-full');
+      sb.classList.toggle('-translate-x-full', !isClosed);
+      bd.classList.toggle('hidden', !isClosed);
+    }
+    function filterFiles(q) {
+      const query = q.toLowerCase();
+      document.querySelectorAll('.file-row').forEach(r => {
+        r.classList.toggle('hidden', !r.dataset.filename.toLowerCase().includes(query));
+      });
+    }
+    function confirmDeleteFile(name) {
+      document.getElementById('delete-file-target').textContent = name;
+      document.getElementById('delete-file-modal').showModal();
+    }
+    document.querySelectorAll('button[aria-label^="Edit "]').forEach(b => {
+      b.onclick = () => { document.getElementById('edit-file-name').textContent = b.getAttribute('aria-label').replace('Edit ', ''); document.getElementById('edit-file-modal').showModal(); };
+    });
+    const permBtn = Array.from(document.querySelectorAll('button')).find(b => b.textContent.trim() === 'Permissions');
+    if (permBtn) permBtn.onclick = () => document.getElementById('chmod-modal').showModal();
+  </script>
+
+
+</body></html>

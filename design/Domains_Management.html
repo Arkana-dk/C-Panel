@@ -1,0 +1,387 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Domains Management — CloudPanel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3e12659a3884fb47===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#2563EB',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#C2410C',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDD5',
+        'on-warning-container': '#7C2D12',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#495C95',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACBFFF',
+        'light-on-secondary-container': '#394C84',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface dark:bg-dark-surface">
+    <div id="sidebar-backdrop" onclick="toggleMobileSidebar()" class="fixed inset-0 z-30 bg-black/40 hidden lg:hidden"></div>
+
+    <aside id="app-sidebar" class="fixed lg:sticky top-0 left-0 z-40 min-h-screen w-64 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-r border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-between transition-transform duration-surface-enter -translate-x-full lg:translate-x-0 shrink-0">
+      <div class="flex flex-col">
+        <div class="h-16 px-4 border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+          <a href="../dashboard-overview/DashboardOverview.html" class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded bg-light-primary-container text-light-on-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">dns</span></div>
+            <span class="sidebar-label font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">CloudPanel</span>
+          </a>
+          <button type="button" onclick="toggleDesktopSidebar()" aria-label="Collapse sidebar" class="hidden lg:inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">dock_to_left</span></button>
+          <button type="button" onclick="toggleMobileSidebar()" aria-label="Close navigation" class="lg:hidden inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span></button>
+        </div>
+        <nav aria-label="Main navigation" class="p-3 flex flex-col gap-gutter-lg overflow-y-auto">
+          <div class="flex flex-col gap-1">
+            <span class="sidebar-label px-3 text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">Overview</span>
+            <a href="../dashboard-overview/DashboardOverview.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span><span class="sidebar-label">Dashboard</span></a>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="sidebar-label px-3 text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">Hosting Management</span>
+            <a href="../websites-management/WebsitesManagement.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">language</span><span class="sidebar-label">Websites</span></a>
+            <a href="../file-manager/FileManager.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_open</span><span class="sidebar-label">File Manager</span></a>
+            <a href="../domain-management/DomainManagement.html" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded-sm bg-light-primary-container/10 dark:bg-dark-primary-container/20 text-light-primary dark:text-dark-primary font-medium text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">public</span><span class="sidebar-label">Domains</span></a>
+            <a href="../database-management/DatabaseManagement.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">database</span><span class="sidebar-label">Databases</span></a>
+            <a href="../email-management/EmailManagement.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span><span class="sidebar-label">Email Accounts</span></a>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="sidebar-label px-3 text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">Tools &amp; Security</span>
+            <a href="../applications/Applications.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">apps</span><span class="sidebar-label">Applications</span></a>
+            <a href="../security/Security.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">shield</span><span class="sidebar-label">Security</span></a>
+            <a href="../backups/Backups.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">backup</span><span class="sidebar-label">Backups</span></a>
+            <a href="../analytics/Analytics.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">analytics</span><span class="sidebar-label">Analytics</span></a>
+            <a href="../advanced-tools/AdvancedTools.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">terminal</span><span class="sidebar-label">Advanced Tools</span></a>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="sidebar-label px-3 text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">Account</span>
+            <a href="../settings/Settings.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span><span class="sidebar-label">Settings</span></a>
+            <a href="../help-support/HelpSupport.html" class="flex items-center gap-3 px-3 py-2 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">help</span><span class="sidebar-label">Help &amp; Support</span></a>
+          </div>
+        </nav>
+      </div>
+      <div class="p-3 border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="px-3 py-2 rounded bg-light-surface-container-low dark:bg-dark-surface-container flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2 min-w-0"><span class="w-2 h-2 rounded-full bg-success shrink-0"></span><span class="sidebar-label text-mono-sm font-mono text-light-on-surface-variant dark:text-dark-on-surface-variant">sg-node-04</span></div>
+          <span class="sidebar-label text-label-sm text-success">99.98%</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 h-16 px-4 md:px-6 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 flex-1 max-w-xl">
+          <button type="button" onclick="toggleMobileSidebar()" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span></button>
+          <div class="relative flex-1">
+            <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search websites, domains, files, or tools (⌘K)..." class="w-full pl-9 pr-12 py-1.5 rounded bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-md focus:outline-none focus:ring-2 focus:ring-accent">
+            <span class="hidden sm:inline-flex items-center px-1.5 py-0.5 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-label-sm font-mono absolute right-2 top-1/2 -translate-y-1/2">⌘K</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="toggleLanguage()" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-label-md"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">translate</span><span id="lang-label">EN</span></button>
+          <button type="button" onclick="toggleTheme()" aria-label="Toggle theme" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low"><span id="theme-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">dark_mode</span></button>
+          <button type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">notifications</span><span class="w-2 h-2 rounded-full bg-warning absolute top-1.5 right-1.5"></span></button>
+          <button type="button" class="inline-flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low">
+            <div class="w-7 h-7 rounded-full bg-light-primary-container text-light-on-primary flex items-center justify-center text-label-sm font-semibold">RP</div>
+            <span class="hidden md:inline text-label-lg">Raka Pratama</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">expand_more</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-4 md:p-6 max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-lg">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <a href="../dashboard-overview/DashboardOverview.html" class="hover:text-light-primary">Hosting Management</a>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+          <span class="text-light-on-surface dark:text-dark-on-surface font-medium">Domains</span>
+        </nav>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Domain Management</h1>
+            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Manage primary domains, subdomains, aliases, redirects, and DNS records in one place.</p>
+          </div>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="document.getElementById(&#39;add-domain-modal&#39;).showModal()" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-primary-container hover:bg-light-primary text-light-on-primary text-label-lg transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Add Domain</span>
+          </button>
+        </div>
+
+        <!-- Tabs: Domains | Subdomains | Aliases | Redirects | DNS Zone Editor -->
+        <div class="border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center gap-1 overflow-x-auto" role="tablist">
+          <button type="button" role="tab" aria-selected="true" onclick="switchTab(&#39;domains&#39;, this)" class="tab-btn whitespace-nowrap px-4 py-2.5 text-label-lg border-b-2 border-light-primary-container text-light-primary dark:text-dark-primary">Domain List (4)</button>
+          <button type="button" role="tab" aria-selected="false" onclick="switchTab(&#39;subdomains&#39;, this)" class="tab-btn whitespace-nowrap px-4 py-2.5 text-label-lg border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">Subdomains (3)</button>
+          <button type="button" role="tab" aria-selected="false" onclick="switchTab(&#39;aliases&#39;, this)" class="tab-btn whitespace-nowrap px-4 py-2.5 text-label-lg border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">Aliases (2)</button>
+          <button type="button" role="tab" aria-selected="false" onclick="switchTab(&#39;redirects&#39;, this)" class="tab-btn whitespace-nowrap px-4 py-2.5 text-label-lg border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">Redirects (2)</button>
+          <button type="button" role="tab" aria-selected="false" onclick="switchTab(&#39;dns&#39;, this)" class="tab-btn whitespace-nowrap px-4 py-2.5 text-label-lg border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">DNS Zone Editor</button>
+        </div>
+
+        <!-- Panel 1: Domain List -->
+        <section id="panel-domains" class="tab-panel w-full overflow-x-auto bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low dark:bg-dark-surface-container border-b border-light-outline-variant dark:border-dark-outline-variant">
+              <tr>
+                <th scope="col" class="px-4 py-3 text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-medium">Domain Name</th>
+                <th scope="col" class="px-4 py-3 text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-medium">Document Root</th>
+                <th scope="col" class="px-4 py-3 text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-medium">SSL Certificate</th>
+                <th scope="col" class="px-4 py-3 text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-medium text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant text-body-md">
+              <tr class="hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container/60">
+                <td class="px-4 py-3.5 font-medium">nusantaratech.id <span class="ml-1.5 px-2 py-0.5 rounded-full bg-light-surface-container text-label-sm">Primary</span></td>
+                <td class="px-4 py-3.5 font-mono text-mono-sm text-light-on-surface-variant">/home/raka/nusantaratech.id/public_html</td>
+                <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1 text-body-sm text-success font-medium"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock</span>Valid • Auto-Renew</span></td>
+                <td class="px-4 py-3.5 text-right"><button type="button" onclick="switchTab(&#39;dns&#39;, document.querySelectorAll(&#39;.tab-btn&#39;)[4])" class="whitespace-nowrap px-3 py-1.5 rounded border border-light-outline-variant dark:border-dark-outline-variant text-label-md hover:bg-light-surface-container-low">Manage DNS</button></td>
+              </tr>
+              <tr class="hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container/60">
+                <td class="px-4 py-3.5 font-medium">kopinusantara.id</td>
+                <td class="px-4 py-3.5 font-mono text-mono-sm text-light-on-surface-variant">/home/raka/kopinusantara.id/public_html</td>
+                <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1 text-body-sm text-success font-medium"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock</span>Valid • Auto-Renew</span></td>
+                <td class="px-4 py-3.5 text-right"><button type="button" onclick="switchTab(&#39;dns&#39;, document.querySelectorAll(&#39;.tab-btn&#39;)[4])" class="whitespace-nowrap px-3 py-1.5 rounded border border-light-outline-variant dark:border-dark-outline-variant text-label-md hover:bg-light-surface-container-low">Manage DNS</button></td>
+              </tr>
+              <tr class="hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container/60">
+                <td class="px-4 py-3.5 font-medium">garudapay.co.id</td>
+                <td class="px-4 py-3.5 font-mono text-mono-sm text-light-on-surface-variant">/home/raka/garudapay.co.id/public</td>
+                <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1 text-body-sm text-success font-medium"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock</span>Wildcard SSL</span></td>
+                <td class="px-4 py-3.5 text-right"><button type="button" onclick="switchTab(&#39;dns&#39;, document.querySelectorAll(&#39;.tab-btn&#39;)[4])" class="whitespace-nowrap px-3 py-1.5 rounded border border-light-outline-variant dark:border-dark-outline-variant text-label-md hover:bg-light-surface-container-low">Manage DNS</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Panel 2: Subdomains -->
+        <section id="panel-subdomains" class="tab-panel hidden w-full overflow-x-auto bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded">
+          <div class="p-4 border-b border-light-outline-variant flex items-center justify-between">
+            <p class="text-body-sm text-light-on-surface-variant">Subdomains let you host separate apps (like <span class="font-mono">staging.</span> or <span class="font-mono">api.</span>) under your main domain.</p>
+            <button type="button" class="whitespace-nowrap px-3 py-1.5 rounded bg-light-primary-container text-light-on-primary text-label-md">Create Subdomain</button>
+          </div>
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low dark:bg-dark-surface-container border-b border-light-outline-variant">
+              <tr><th class="px-4 py-3 text-label-md">Subdomain</th><th class="px-4 py-3 text-label-md">Document Root</th><th class="px-4 py-3 text-label-md">SSL</th></tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant text-body-md">
+              <tr><td class="px-4 py-3 font-mono text-mono-md">staging.kopinusantara.id</td><td class="px-4 py-3 font-mono text-mono-sm text-light-on-surface-variant">/home/raka/kopinusantara.id/staging</td><td class="px-4 py-3 text-warning text-body-sm">Expiring in 7d</td></tr>
+              <tr><td class="px-4 py-3 font-mono text-mono-md">api.garudapay.co.id</td><td class="px-4 py-3 font-mono text-mono-sm text-light-on-surface-variant">/home/raka/garudapay.co.id/api</td><td class="px-4 py-3 text-success text-body-sm">Valid</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Panel 3: Aliases -->
+        <section id="panel-aliases" class="tab-panel hidden bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant rounded p-5 flex flex-col gap-3">
+          <div class="flex items-center justify-between"><h2 class="font-headline text-title-lg">Domain Aliases</h2><button type="button" class="px-3 py-1.5 rounded bg-light-primary-container text-light-on-primary text-label-md">Add Alias</button></div>
+          <p class="text-body-sm text-light-on-surface-variant">Aliases point secondary domain names to the same website content as your primary domain.</p>
+          <div class="p-3 rounded border border-light-outline-variant flex items-center justify-between"><span class="font-mono text-mono-md">nusantaratech.com → nusantaratech.id</span><span class="text-label-sm text-success">Active</span></div>
+        </section>
+
+        <!-- Panel 4: Redirects -->
+        <section id="panel-redirects" class="tab-panel hidden bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant rounded p-5 flex flex-col gap-3">
+          <div class="flex items-center justify-between"><h2 class="font-headline text-title-lg">URL Redirects</h2><button type="button" class="px-3 py-1.5 rounded bg-light-primary-container text-light-on-primary text-label-md">Add Redirect</button></div>
+          <p class="text-body-sm text-light-on-surface-variant">Automatically send visitors from an old URL or non-www domain to a new destination.</p>
+          <div class="p-3 rounded border border-light-outline-variant flex items-center justify-between"><span class="font-mono text-mono-md">www.nusantaratech.id → https://nusantaratech.id</span><span class="px-2 py-0.5 rounded bg-light-surface-container text-label-sm">301 Permanent</span></div>
+        </section>
+
+        <!-- Panel 5: DNS Zone Editor -->
+        <section id="panel-dns" class="tab-panel hidden bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant rounded overflow-hidden">
+          <div class="p-4 border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="text-title-md">DNS Zone:</span>
+              <select class="px-3 py-1.5 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm">
+                <option>nusantaratech.id</option><option>kopinusantara.id</option><option>garudapay.co.id</option>
+              </select>
+            </div>
+            <button type="button" class="whitespace-nowrap px-3 py-1.5 rounded bg-light-primary-container text-light-on-primary text-label-md">Add DNS Record</button>
+          </div>
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low dark:bg-dark-surface-container border-b border-light-outline-variant">
+              <tr><th class="px-4 py-2.5 text-label-md">Type</th><th class="px-4 py-2.5 text-label-md">Name</th><th class="px-4 py-2.5 text-label-md">Value / Target</th><th class="px-4 py-2.5 text-label-md">TTL</th></tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant font-mono text-mono-sm">
+              <tr><td class="px-4 py-3 font-semibold text-light-primary">A</td><td class="px-4 py-3">@</td><td class="px-4 py-3">103.145.22.84</td><td class="px-4 py-3 tabular-nums">3600</td></tr>
+              <tr><td class="px-4 py-3 font-semibold text-light-primary">CNAME</td><td class="px-4 py-3">www</td><td class="px-4 py-3">nusantaratech.id</td><td class="px-4 py-3 tabular-nums">3600</td></tr>
+              <tr><td class="px-4 py-3 font-semibold text-light-primary">MX</td><td class="px-4 py-3">@</td><td class="px-4 py-3">10 mail.nusantaratech.id</td><td class="px-4 py-3 tabular-nums">14400</td></tr>
+              <tr><td class="px-4 py-3 font-semibold text-light-primary">TXT</td><td class="px-4 py-3">@</td><td class="px-4 py-3">v=spf1 ip4:103.145.22.84 ~all</td><td class="px-4 py-3 tabular-nums">3600</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <dialog id="add-domain-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant p-0 w-full max-w-md shadow-lg backdrop:bg-black/40">
+    <header class="px-6 py-4 border-b border-light-outline-variant flex items-center justify-between"><h2 class="font-headline text-title-lg">Add New Domain</h2><button type="button" onclick="document.getElementById(&#39;add-domain-modal&#39;).close()"><span class="material-symbols-outlined">close</span></button></header>
+    <form class="p-6 flex flex-col gap-4" onsubmit="event.preventDefault(); document.getElementById(&#39;add-domain-modal&#39;).close();">
+      <div class="flex flex-col gap-1.5"><label class="text-label-md">Domain Name</label><input type="text" placeholder="e.g. tokokita.id" required class="px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-body-md"></div>
+      <div class="flex flex-col gap-1.5"><label class="text-label-md">Document Root</label><input type="text" value="/home/raka/tokokita.id/public_html" class="px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm"></div>
+      <footer class="pt-4 border-t border-light-outline-variant flex justify-end gap-2"><button type="button" onclick="document.getElementById(&#39;add-domain-modal&#39;).close()" class="px-4 py-2 rounded border border-light-outline-variant text-label-lg">Cancel</button><button type="submit" class="px-4 py-2 rounded bg-light-primary-container text-light-on-primary text-label-lg">Add Domain</button></footer>
+    </form>
+  </dialog>
+
+  <dialog id="add-dns-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant p-0 w-full max-w-md shadow-lg backdrop:bg-black/40">
+    <header class="px-6 py-4 border-b border-light-outline-variant flex items-center justify-between"><h2 class="font-headline text-title-lg">Add DNS Record</h2><button type="button" onclick="document.getElementById(&#39;add-dns-modal&#39;).close()"><span class="material-symbols-outlined">close</span></button></header>
+    <form class="p-6 flex flex-col gap-4" onsubmit="event.preventDefault(); document.getElementById(&#39;add-dns-modal&#39;).close(); showToast(&#39;DNS record added.&#39;);">
+      <div class="grid grid-cols-2 gap-3">
+        <div class="flex flex-col gap-1.5"><label class="text-label-md">Type</label><select class="px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm"><option>A</option><option>AAAA</option><option>CNAME</option><option>MX</option><option>TXT</option></select></div>
+        <div class="flex flex-col gap-1.5"><label class="text-label-md">TTL</label><input type="number" value="3600" class="px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm"></div>
+      </div>
+      <div class="flex flex-col gap-1.5"><label class="text-label-md">Name / Host</label><input type="text" placeholder="e.g. @ or api" required class="px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm"></div>
+      <div class="flex flex-col gap-1.5"><label class="text-label-md">Value / Target</label><input type="text" placeholder="e.g. 103.145.22.84" required class="px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm"></div>
+      <footer class="pt-4 border-t border-light-outline-variant flex justify-end gap-2"><button type="button" onclick="document.getElementById(&#39;add-dns-modal&#39;).close()" class="px-4 py-2 rounded border border-light-outline-variant text-label-lg">Cancel</button><button type="submit" class="px-4 py-2 rounded bg-light-primary-container text-light-on-primary text-label-lg">Save Record</button></footer>
+    </form>
+  </dialog>
+
+  <div id="crud-toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded bg-light-inverse-surface text-light-inverse-on-surface text-body-md shadow-lg"></div>
+
+  <script>
+    function showToast(msg) { const t = document.getElementById('crud-toast'); t.textContent = msg; t.classList.remove('hidden'); setTimeout(() => t.classList.add('hidden'), 2600); }
+    function toggleTheme() { const d = document.documentElement.classList.toggle('dark'); document.getElementById('theme-icon').textContent = d ? 'light_mode' : 'dark_mode'; }
+    function toggleLanguage() { const l = document.getElementById('lang-label'); l.textContent = l.textContent === 'EN' ? 'ID' : 'EN'; }
+    function toggleDesktopSidebar() { const sb = document.getElementById('app-sidebar'); const c = sb.classList.toggle('w-16'); sb.classList.toggle('w-64', !c); sb.querySelectorAll('.sidebar-label').forEach(e => e.classList.toggle('hidden', c)); }
+    function toggleMobileSidebar() { const sb = document.getElementById('app-sidebar'); const bd = document.getElementById('sidebar-backdrop'); const cl = sb.classList.contains('-translate-x-full'); sb.classList.toggle('-translate-x-full', !cl); bd.classList.toggle('hidden', !cl); }
+    function switchTab(id, btn) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('panel-' + id).classList.remove('hidden');
+      document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('border-light-primary-container', 'text-light-primary', 'dark:text-dark-primary'); b.classList.add('border-transparent', 'text-light-on-surface-variant'); b.setAttribute('aria-selected', 'false'); });
+      btn.classList.add('border-light-primary-container', 'text-light-primary', 'dark:text-dark-primary'); btn.classList.remove('border-transparent', 'text-light-on-surface-variant'); btn.setAttribute('aria-selected', 'true');
+    }
+    const addDnsBtn = Array.from(document.querySelectorAll('button')).find(b => b.textContent.trim() === 'Add DNS Record');
+    if (addDnsBtn) addDnsBtn.onclick = () => document.getElementById('add-dns-modal').showModal();
+  </script>
+
+
+</body></html>
